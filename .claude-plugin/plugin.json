@@ -1,0 +1,9 @@
+{
+  "name": "job-hunt",
+  "description": "Find and apply to AI/ML/LLM jobs on Naukri and LinkedIn (Easy Apply) through Claude in Chrome. Answers screening questions only from your profile, logs every application, and builds a PDF of jobs you must apply to yourself.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Manish Patel"
+  },
+  "keywords": ["jobs", "job-search", "naukri", "linkedin", "chrome", "automation"]
+}

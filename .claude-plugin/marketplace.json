@@ -1,0 +1,14 @@
+{
+  "name": "job-hunt-plugin",
+  "owner": {
+    "name": "Manish Patel"
+  },
+  "plugins": [
+    {
+      "name": "job-hunt",
+      "source": "./",
+      "description": "Find and apply to AI/ML/LLM jobs on Naukri and LinkedIn via Claude in Chrome, with a profile-only answer policy and a manual-apply PDF.",
+      "version": "0.1.0"
+    }
+  ]
+}

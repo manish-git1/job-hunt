@@ -1,0 +1,18 @@
+# Personal data - never publish
+profile.md
+job-hunt-data/
+logs/
+*.log
+Manual_Apply_Jobs.pdf
+*.pdf
+
+# Local Claude Code state
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
