@@ -21,7 +21,7 @@ OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else (desktop if desktop.is
 
 src = DATA / "manual-jobs.json"
 if not src.exists():
-    sys.exit(f"No {src} yet - run /job-hunt once to create the data folder.")
+    sys.exit(f"No {src} yet - run /setup (step 1) first.")
 jobs = [j for j in json.loads(src.read_text(encoding="utf-8")) if j.get("status", "open") == "open"]
 jobs.sort(key=lambda j: j.get("added", ""), reverse=True)
 

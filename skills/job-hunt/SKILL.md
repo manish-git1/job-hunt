@@ -13,7 +13,16 @@ Search fresh postings, apply to good fits, collect jobs the user must apply to t
   - `profile.md`: the candidate profile and search settings. **Answer only from this file.**
   - `applied-jobs.md`: every submitted application, plus a "Skipped" list.
   - `manual-jobs.json`: jobs the user must apply to themselves.
-- **First run:** if the data folder or a file in it is missing, create the folder and copy the templates from this skill's base directory (`profile.example.md` → `profile.md`, `applied-jobs.md`, `manual-jobs.json`). Then **stop and ask the user to fill in `profile.md`** before searching. Never run with the example profile.
+  - `setup-status.json`: progress of the three setup steps.
+
+## Before anything: steps 1 and 2 must be done
+
+This skill is **Step 3** of three. Read `setup-status.json` first:
+- No `step1_profile`, or no `profile.md` → **stop**. Tell the user to run Step 1, **`/setup`** (as a plugin: `/job-hunt:setup`), which sets up their resume and preferences. Never run with the example profile.
+- No `step2_dryrun` → **stop**. Tell the user to run Step 2, **`/dryrun`** (`/job-hunt:dryrun`), which connects Claude in Chrome and checks their portal sign-ins.
+- Both present → continue. Only use the portals listed in `portals` (default: both). If `applied-jobs.md` or `manual-jobs.json` is missing, copy the template from this skill's base directory.
+
+If the browser tools fail mid-run (extension disconnected), stop and tell the user to re-run Step 2.
 
 ## Every run, in order
 

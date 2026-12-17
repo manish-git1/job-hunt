@@ -1,5 +1,6 @@
 {
   "name": "job-hunt-plugin",
+  "description": "Job search and apply automation for Naukri and LinkedIn via Claude in Chrome, in three steps: /setup, /dryrun, /job-hunt.",
   "owner": {
     "name": "Manish Patel"
   },
@@ -8,7 +9,7 @@
       "name": "job-hunt",
       "source": "./",
       "description": "Find and apply to AI/ML/LLM jobs on Naukri and LinkedIn via Claude in Chrome, with a profile-only answer policy and a manual-apply PDF.",
-      "version": "0.1.0"
+      "version": "0.2.0"
     }
   ]
 }

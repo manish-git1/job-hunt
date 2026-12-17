@@ -1,4 +1,4 @@
-# Candidate profile (example — copy to ~/.claude/job-hunt-data/profile.md and edit)
+# Candidate profile (example — Step 1, `/setup`, writes yours to ~/.claude/job-hunt-data/profile.md; keep these headings)
 
 Claude answers screening questions ONLY from this file. Anything not covered here, it asks you
 (or, in an unattended run, skips the job and logs the question). Be accurate: whatever you write
